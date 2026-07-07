@@ -1,0 +1,6 @@
+{
+  "name": "Administrasi Guru SMAIA 6 Cilegon",
+  "description": "Aplikasi administrasi guru terintegrasi real-time untuk absensi, pengolahan nilai, jurnal guru, dan jadwal mengajar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
